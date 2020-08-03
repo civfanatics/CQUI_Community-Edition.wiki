@@ -1,4 +1,4 @@
-This is from a post by chaorace
+This is from a post by chaorace, in this issue thread: https://github.com/civfanatics/CQUI_Community-Edition/issues/116
 
 The file replacement mechanism and the lua include statement are different units with their own quirks.
 
