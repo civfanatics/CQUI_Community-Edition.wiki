@@ -1,5 +1,6 @@
-A user can put CQUI_Settings_Local in whatever folder is the _parent_ of where CQUI.modinfo is located and it will be loaded.  It also will _not_ be updated whenever things are pushed to the Steam Workshop.
-Also modified the CQUI description to say "2020 Civfanatics Version", instead of "Updated May 2020", as it implies it hasn't been updated since then.
+A user can put CQUI_Settings_Local in whatever folder is the _parent_ of where CQUI.modinfo is located and it will be loaded.  It also will _not_ be updated whenever things are pushed to the Steam Workshop.  
+
+**Note: **A CQUI_Settings_Local file in the mod's parent folder will overwrite any settings of a CQUI_Settings_Local file in the same folder as the mod (i.e. the version of that file that changes every time a new version of the mod is pushed to the Steam Workshop).
 
 This is a snippet from the readme, showing where to put the CQUI_Settings_Local file:
 
